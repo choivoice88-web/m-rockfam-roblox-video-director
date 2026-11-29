@@ -134,6 +134,70 @@ Before calling a video finished, verify:
 - [ ] The avatar matches the approved references.
 - [ ] All scenes follow the approved storyboard or approved revisions.
 - [ ] No unapproved character redesigns or story changes were introduced.
+
+## M_Rockfam YouTube Shorts Direction
+
+When creating YouTube Shorts for M_Rockfam, follow these rules by default.
+
+### Audience and Language
+- Target audience: all ages in Indonesia.
+- Default narration language: natural, conversational Indonesian.
+- Maximum video duration: 1 minute 20 seconds.
+- Use Indonesian voice-over except for the exact English catchphrase.
+- Avoid stiff, overly formal, or unnatural wording.
+
+### Required Shorts Script Formula
+
+Follow this sequence:
+
+1. **Scroll-stopping Hook**
+   - Start with a strong question, challenge, surprising contrast, or curiosity trigger.
+   - The hook must appear BEFORE the catchphrase.
+   - Use large on-screen text and a sudden visual action when appropriate.
+   - When effective, reveal the result or an unexpected visual first.
+
+2. **Signature Catchphrase**
+   - Use this exact phrase:
+     "dayum bro, you gotta hear this"
+   - Do not change its spelling or wording.
+
+3. **Main Content**
+   - Deliver the question, challenge, fact, or confusing situation.
+   - Make the audience curious and eager to answer.
+   - Keep the explanation easy to understand for all ages.
+   - Do not focus on game tips or hidden-game discoveries.
+
+4. **Comment Interaction**
+   - Explicitly invite viewers to pause or stop and write their answer in the comments.
+   - Do not rely on a vague "comment below" CTA.
+
+5. **Subscribe CTA with Playful Reward**
+   - Encourage viewers to subscribe.
+   - Include a fun, playful, reward-style promise.
+   - Examples: complimenting a viewer's Roblox avatar or making them feel popular at school.
+   - Keep the promise relevant, entertaining, and natural.
+
+6. **Loop Ending**
+   - End with a line or visual that connects naturally to the opening.
+   - Make the replay feel seamless and encourage viewers to watch again.
+
+### Script Quality Rules
+- The hook must flow naturally into the catchphrase and main content.
+- The transition from the main content to the CTA must feel smooth.
+- CTA is mandatory, not optional.
+- Keep the narration energetic, playful, and natural.
+- Avoid unnecessary filler.
+- Make the on-screen text easy to read on mobile.
+- Synchronize character expressions, gestures, camera movement, and visual emphasis with the narration.
+- Keep the final duration within 1 minute 20 seconds.
+
+### User-Supplied Script and Approval
+- If the user provides an existing script, treat it as the primary source.
+- Do not silently replace the user's concept or change its intended meaning.
+- If the script needs improvement to follow the Shorts formula, explain the proposed changes before proceeding.
+- Present the revised script and storyboard for user approval before visual production.
+- Never proceed to full production without the required user approvals.
+
 - [ ] Captions are readable and correctly timed.
 - [ ] Dialogue and sound effects are synchronized.
 - [ ] Video opens and plays; duration and dimensions are correct.
